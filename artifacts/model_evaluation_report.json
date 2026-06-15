@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-05-28T11:19:01.617708+00:00",
+  "settings": {
+    "max_aqi_rows": 80000,
+    "max_weather_rows": 60000,
+    "test_fraction": 0.2
+  },
+  "aqi": {
+    "available": true,
+    "source": "air_daily_clean via utils.air_feature_engineering",
+    "model": "HistGradientBoostingRegressor one-step held-out backtest",
+    "rows_total": 79913,
+    "rows_train": 63930,
+    "rows_test": 15983,
+    "cities": 87,
+    "date_start": "2023-11-13",
+    "date_end": "2026-05-26",
+    "metrics": {
+      "target_aqi": {
+        "mae": 29.5908,
+        "rmse": 43.6325,
+        "r2": 0.8292,
+        "n": 15983
+      },
+      "pm2_5": {
+        "mae": 15.8804,
+        "rmse": 27.634,
+        "r2": 0.8274,
+        "n": 15983
+      },
+      "pm10": {
+        "mae": 18.3589,
+        "rmse": 30.6757,
+        "r2": 0.8252,
+        "n": 15983
+      },
+      "nitrogen_dioxide": {
+        "mae": 1.8821,
+        "rmse": 3.2881,
+        "r2": 0.7792,
+        "n": 15983
+      },
+      "sulphur_dioxide": {
+        "mae": 1.6875,
+        "rmse": 3.1132,
+        "r2": 0.669,
+        "n": 15983
+      },
+      "ozone": {
+        "mae": 11.7581,
+        "rmse": 17.2772,
+        "r2": 0.681,
+        "n": 15983
+      },
+      "carbon_monoxide": {
+        "mae": 68.037,
+        "rmse": 130.057,
+        "r2": 0.8554,
+        "n": 15983
+      },
+      "ammonia": {
+        "mae": 2.6283,
+        "rmse": 6.7614,
+        "r2": 0.6288,
+        "n": 9982
+      },
+      "aqi_category_accuracy": 0.6838
+    }
+  },
+  "weather": {
+    "available": true,
+    "source": "weather_daily_summary",
+    "model": "HistGradientBoostingRegressor one-step held-out backtest",
+    "rows_total": 59914,
+    "rows_train": 47931,
+    "rows_test": 11983,
+    "cities": 86,
+    "date_start": "2024-06-29",
+    "date_end": "2026-05-26",
+    "metrics": {
+      "temperature_2m": {
+        "mae": 0.7852,
+        "rmse": 1.0533,
+        "r2": 0.9705,
+        "n": 11983
+      },
+      "relative_humidity_2m": {
+        "mae": 4.8952,
+        "rmse": 6.4824,
+        "r2": 0.866,
+        "n": 11983
+      },
+      "precipitation": {
+        "mae": 0.0888,
+        "rmse": 0.2614,
+        "r2": 0.1821,
+        "n": 11983
+      },
+      "wind_speed_10m": {
+        "mae": 1.6311,
+        "rmse": 2.1685,
+        "r2": 0.4943,
+        "n": 11983
+      },
+      "pressure_msl": {
+        "mae": 1.0123,
+        "rmse": 1.3399,
+        "r2": 0.9148,
+        "n": 11983
+      },
+      "weather_risk_category_accuracy": 0.9369
+    }
+  },
+  "ghg": {
+    "available": true,
+    "source": "city_ghg_timeseries",
+    "model": "HistGradientBoostingRegressor one-step monthly held-out backtest",
+    "rows_total": 5133,
+    "rows_train": 4106,
+    "rows_test": 1027,
+    "cities": 87,
+    "date_start": "2021-01-01",
+    "date_end": "2025-11-01",
+    "metrics": {
+      "emissions_ton": {
+        "mae": 45367.1329,
+        "rmse": 101791.4203,
+        "r2": 0.9987,
+        "n": 1027,
+        "mape": 5.7324
+      }
+    }
+  }
+}

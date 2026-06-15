@@ -1,0 +1,2 @@
+city,state,country,inventory_year,reporting_year,sector,subsector,scope,gas,co2e_total_ton,co2_ton,ch4_ton,n2o_ton,hfc_ton,activity_value,activity_unit,methodology,data_quality,source,citation,source_url
+Example City,Example State,India,2023,2024,Stationary Energy,Residential Buildings,Scope 1,CO2e,0,,,,,,,GPC/IPCC inventory,reported,Official city GHG inventory,Replace with official inventory citation,https://example.org

@@ -1,0 +1,508 @@
+[
+  {
+    "section": "air_history",
+    "item": "rows",
+    "value": 1428714
+  },
+  {
+    "section": "air_history",
+    "item": "distinct_cities",
+    "value": 87
+  },
+  {
+    "section": "air_daily_summary",
+    "item": "rows",
+    "value": 714357
+  },
+  {
+    "section": "air_daily_summary",
+    "item": "distinct_cities",
+    "value": 87
+  },
+  {
+    "section": "air_daily_clean",
+    "item": "rows",
+    "value": 714357
+  },
+  {
+    "section": "air_daily_clean",
+    "item": "distinct_cities",
+    "value": 87
+  },
+  {
+    "section": "weather_history",
+    "item": "rows",
+    "value": 7764640
+  },
+  {
+    "section": "weather_history",
+    "item": "distinct_cities",
+    "value": 83
+  },
+  {
+    "section": "weather_daily_summary",
+    "item": "rows",
+    "value": 1941160
+  },
+  {
+    "section": "weather_daily_summary",
+    "item": "distinct_cities",
+    "value": 83
+  },
+  {
+    "section": "city_ghg_inventory",
+    "item": "rows",
+    "value": 15660
+  },
+  {
+    "section": "city_ghg_inventory",
+    "item": "distinct_cities",
+    "value": 87
+  },
+  {
+    "section": "city_ghg_timeseries",
+    "item": "rows",
+    "value": 20880
+  },
+  {
+    "section": "city_ghg_timeseries",
+    "item": "distinct_cities",
+    "value": 87
+  },
+  {
+    "section": "water_history",
+    "item": "rows",
+    "value": 2418900
+  },
+  {
+    "section": "water_history",
+    "item": "distinct_cities",
+    "value": 21
+  },
+  {
+    "section": "water_pdf_observations",
+    "item": "rows",
+    "value": 4764
+  },
+  {
+    "section": "water_pdf_observations",
+    "item": "distinct_cities",
+    "value": 61
+  },
+  {
+    "section": "water_pdf_wqi_summary",
+    "item": "rows",
+    "value": 141
+  },
+  {
+    "section": "water_pdf_wqi_summary",
+    "item": "distinct_cities",
+    "value": 61
+  },
+  {
+    "section": "air_history",
+    "item": "null_avg_value",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "negative_avg_value",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "duplicate_unique_key_rows",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "coverage",
+    "value": [
+      "2023-03-26T00:00",
+      "2026-06-10T12:00",
+      87
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "pm2_5_count_min_max_avg",
+    "value": [
+      204102,
+      0.2,
+      371.6,
+      35.90911603022018
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "pm2_5_above_practical_cap_500.0",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "pm10_count_min_max_avg",
+    "value": [
+      204102,
+      0.3,
+      3233.6,
+      67.74517055197892
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "pm10_above_practical_cap_500.0",
+    "value": 2839
+  },
+  {
+    "section": "air_history",
+    "item": "nitrogen_dioxide_count_min_max_avg",
+    "value": [
+      204102,
+      0.0,
+      215.1,
+      12.561872495124986
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "nitrogen_dioxide_above_practical_cap_400.0",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "sulphur_dioxide_count_min_max_avg",
+    "value": [
+      204102,
+      0.0,
+      599.6,
+      12.371952749115637
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "sulphur_dioxide_above_practical_cap_1600.0",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "ozone_count_min_max_avg",
+    "value": [
+      204102,
+      0.0,
+      557.0,
+      92.39494468452048
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "ozone_above_practical_cap_800.0",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "carbon_monoxide_count_min_max_avg",
+    "value": [
+      204102,
+      70.0,
+      8157.0,
+      403.57264994953505
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "carbon_monoxide_above_practical_cap_50000.0",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "ammonia_count_min_max_avg",
+    "value": [
+      0,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "ammonia_above_practical_cap_1800.0",
+    "value": 0
+  },
+  {
+    "section": "air_history",
+    "item": "composite_aqi_count_min_max_avg",
+    "value": [
+      204102,
+      10.0,
+      500.0,
+      130.42158332598407
+    ]
+  },
+  {
+    "section": "air_history",
+    "item": "composite_aqi_above_practical_cap_500.0",
+    "value": 0
+  },
+  {
+    "section": "air_daily_clean",
+    "item": "null_clean_daily_mean",
+    "value": 0
+  },
+  {
+    "section": "air_daily_clean",
+    "item": "negative_clean_daily_mean",
+    "value": 0
+  },
+  {
+    "section": "air_daily_clean",
+    "item": "cpcb_cap_rows",
+    "value": 1577
+  },
+  {
+    "section": "air_daily_clean",
+    "item": "robust_outlier_rows",
+    "value": 506
+  },
+  {
+    "section": "air_daily_clean",
+    "item": "duplicate_unique_key_rows",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "null_value",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "coverage",
+    "value": [
+      "2020-01-01T00:00",
+      "2026-06-10T18:00",
+      83
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "duplicate_unique_key_rows",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "temperature_2m_count_min_max_avg",
+    "value": [
+      776464,
+      -12.0,
+      47.2,
+      24.001746893610004
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "temperature_2m_outside_range_-20_55",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "relative_humidity_2m_count_min_max_avg",
+    "value": [
+      776464,
+      3.0,
+      100.0,
+      69.92755620350718
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "relative_humidity_2m_outside_range_0_100",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "precipitation_count_min_max_avg",
+    "value": [
+      776464,
+      0.0,
+      50.6,
+      0.1647176173009953
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "precipitation_outside_range_0_500",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "rain_count_min_max_avg",
+    "value": [
+      776464,
+      0.0,
+      50.6,
+      0.16464137422984196
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "rain_outside_range_0_500",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "pressure_msl_count_min_max_avg",
+    "value": [
+      776464,
+      971.6,
+      1026.9,
+      1009.4963687949473
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "pressure_msl_outside_range_850_1100",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "wind_speed_10m_count_min_max_avg",
+    "value": [
+      776464,
+      0.0,
+      68.9,
+      8.795461991798717
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "wind_speed_10m_outside_range_0_250",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "wind_gusts_10m_count_min_max_avg",
+    "value": [
+      776464,
+      0.4,
+      142.9,
+      19.651532331183418
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "wind_gusts_10m_outside_range_0_300",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "cloud_cover_count_min_max_avg",
+    "value": [
+      776464,
+      0.0,
+      100.0,
+      48.837461878464424
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "cloud_cover_outside_range_0_100",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "wind_direction_10m_count_min_max_avg",
+    "value": [
+      776464,
+      1.0,
+      360.0,
+      190.5105426652105
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "wind_direction_10m_outside_range_0_360",
+    "value": 0
+  },
+  {
+    "section": "weather_history",
+    "item": "apparent_temperature_count_min_max_avg",
+    "value": [
+      776464,
+      -16.7,
+      49.7,
+      25.938182581549178
+    ]
+  },
+  {
+    "section": "weather_history",
+    "item": "apparent_temperature_outside_range_-30_65",
+    "value": 0
+  },
+  {
+    "section": "weather_daily_summary",
+    "item": "null_daily_mean",
+    "value": 0
+  },
+  {
+    "section": "weather_daily_summary",
+    "item": "duplicate_unique_key_rows",
+    "value": 0
+  },
+  {
+    "section": "city_ghg_inventory",
+    "item": "null_co2e_total_ton",
+    "value": 0
+  },
+  {
+    "section": "city_ghg_inventory",
+    "item": "negative_co2e_total_ton",
+    "value": 0
+  },
+  {
+    "section": "city_ghg_inventory",
+    "item": "coverage",
+    "value": [
+      2021,
+      2025,
+      87
+    ]
+  },
+  {
+    "section": "city_ghg_inventory",
+    "item": "zero_co2e_rows",
+    "value": 11745
+  },
+  {
+    "section": "city_ghg_inventory",
+    "item": "duplicate_unique_key_rows",
+    "value": 0
+  },
+  {
+    "section": "city_ghg_timeseries",
+    "item": "null_emissions_quantity_ton",
+    "value": 0
+  },
+  {
+    "section": "city_ghg_timeseries",
+    "item": "negative_emissions_quantity_ton",
+    "value": 0
+  },
+  {
+    "section": "city_ghg_timeseries",
+    "item": "coverage",
+    "value": [
+      "2021-01",
+      "2025-12",
+      87
+    ]
+  },
+  {
+    "section": "city_ghg_timeseries",
+    "item": "zero_emission_rows",
+    "value": 0
+  },
+  {
+    "section": "city_ghg_timeseries",
+    "item": "duplicate_unique_key_rows",
+    "value": 0
+  }
+]

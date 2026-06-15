@@ -1,0 +1,64 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime logs
+*.log
+streamlit.*.log
+codex_test.txt
+
+# Generated runtime outputs
+latest_run.json
+artifacts/dashboard_ready.json
+
+# Large regenerated data stores
+knowledge_base/knowledge_base.db
+knowledge_base/chroma_db/
+
+# Trained model binaries; regenerate locally or publish with Git LFS/releases
+artifacts/models/*.pkl
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+## Local environment and secrets
+.venv/
+.env
+
+## Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+## Streamlit/runtime logs
+streamlit.err.log
+streamlit.out.log
+
+## Generated runtime outputs
+latest_run.json
+artifacts/dashboard_ready.json
+
+## Generated local databases and vector stores
+knowledge_base/knowledge_base.db
+knowledge_base/chroma_db/
+
+## Generated model binaries
+artifacts/models/aqi_forecaster.pkl
+artifacts/models/ghg_forecaster.pkl
+artifacts/models/weather_forecaster.pkl

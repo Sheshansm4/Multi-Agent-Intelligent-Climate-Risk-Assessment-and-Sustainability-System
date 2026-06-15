@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-06-15T04:19:34.128174+00:00",
+  "models": {
+    "aqi": {
+      "available": true,
+      "path": "artifacts\\models\\aqi_forecaster.pkl",
+      "size_bytes": 51750520,
+      "training_info": {
+        "trained": true,
+        "rows": 101964,
+        "cities": 87,
+        "start_date": "2023-03-26",
+        "end_date": "2026-06-10",
+        "targets": [
+          "carbon_monoxide",
+          "nitrogen_dioxide",
+          "ozone",
+          "pm10",
+          "pm2_5",
+          "sulphur_dioxide",
+          "target_aqi"
+        ],
+        "source": "air_daily_clean via utils.air_feature_engineering",
+        "model": "HistGradientBoostingRegressor recursive daily forecast",
+        "error": null
+      },
+      "targets": [
+        "carbon_monoxide",
+        "nitrogen_dioxide",
+        "ozone",
+        "pm10",
+        "pm2_5",
+        "sulphur_dioxide",
+        "target_aqi"
+      ]
+    }
+  }
+}

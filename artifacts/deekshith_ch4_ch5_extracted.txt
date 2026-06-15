@@ -1,0 +1,105 @@
+00120 | -            | Chapter 4
+00121 | -            | SYSTEM DESIGN AND ARCHITECTURE
+00122 | -            | This chapter describes the overall system architecture of the proposed RAG-based regulatory template population system, including the high-level design, the individual component design, and the aligned template structure that makes accurate retrieval possible.
+00123 | Heading2     | 4.1 High-Level System Architecture
+00124 | -            | The proposed system follows a six-stage pipeline architecture. The pipeline accepts three heterogeneous reference documents — an equipment qualification SOP, 21 CFR Part 211, and ICH Q7/Q9/Q10 guidelines — along with a structured validation template, and produces a fully populated output document. The architecture diagram below illustrates the data flow through the pipeline.
+00125 | -            | Reference DOCX Files
+00126 | -            | →
+00127 | -            | Hierarchical Chunker
+00128 | -            | →
+00129 | -            | BGE Embedder + FAISS Index
+00130 | -            | →
+00131 | -            | Heading-Aware Retriever
+00132 | -            | →
+00133 | -            | LLM Reranker / Synthesiser
+00134 | -            | SOP + CFR + ICH 3 DOCX files
+00135 | -            | Heading styles → body chunks
+00136 | -            | BAAI/bge-base FAISS IndexFlatIP
+00137 | -            | Section-num match +60% keyword
+00138 | -            | select_best or synthesize
+00139 | -            | ↓
+00140 | -            | RETRIEVE MODE
+00141 | -            | Heading match found → LLM selects best from top-K candidates → selected chunk text inserted verbatim into template
+00142 | -            | OR
+00143 | -            | SYNTHESISE MODE
+00144 | -            | No heading match + score < 0.65 → LLM generates from top-3 retrieved chunks; strictly grounded in reference content
+00145 | -            | The pipeline is organized into three logical layers:
+00146 | ListParagraph | Document Processing Layer: hierarchical DOCX parsing using heading styles, body-only embedding using BAAI/bge-base-en-v1.5, FAISS index construction and caching.
+00147 | ListParagraph | Retrieval Layer: heading-aware structural matching with section-number enforcement, placeholder-augmented semantic search, and top-K candidate assembly without cross-section deduplication.
+00148 | ListParagraph | Generation Layer: LLM-assisted selection from candidates for all sections; LLM synthesis when the section is absent from the corpus; verbatim insertion of selected text into the template.
+00149 | Heading2     | 4.2 Component Design
+00150 | Heading3     | 4.2.1 Hierarchical Document Chunker
+00151 | -            | The chunker reads each reference DOCX file using python-docx and detects paragraph styles (Heading 1, Heading 2, Heading 3). For each heading paragraph, all subsequent body paragraphs are collected until the next heading and stored as a single chunk. The chunk data structure contains: id (UUID), text (body text only — this is what gets embedded), heading (stored as metadata, not embedded), heading_path (ordered list of ancestor headings from root to this section), level (1, 2, or 3), source (filename), and word_count. The deliberate exclusion of heading text from the embedding prevents numbered headings from biasing similarity scores across semantically unrelated sections — a key design decision that eliminates the generic chunk dominance problem common in small pharmaceutical corpora.
+00152 | Heading3     | 4.2.2 Semantic Embedder and FAISS Index
+00153 | -            | All chunk body texts are encoded using BAAI/bge-base-en-v1.5, a retrieval-optimised bi-encoder model producing 768-dimensional dense vectors. Embeddings are L2-normalised before storage in the FAISS index. The index uses IndexFlatIP (flat inner-product), which computes exact cosine similarity on normalised vectors with no approximation. The FAISS index and chunk metadata list are both persisted to disk after the initial build. On subsequent runs the system loads the cached index, avoiding re-embedding costs. Template placeholders are also read and concatenated with heading text to form richer retrieval queries.
+00154 | Heading3     | 4.2.3 Heading-Aware Retriever
+00155 | -            | The retriever implements a two-stage candidate construction strategy. In Stage 1, all chunks from the best-matching source document are searched for a structural heading match with the template heading. The matching function enforces two rules: if both headings contain section numbers, the numbers must match; and at least 60% of meaningful keywords (after stop-word removal) must overlap. A structurally matched chunk is assigned score 1.0 and placed as the first candidate. In Stage 2, FAISS semantic search using the heading concatenated with the placeholder description produces additional candidates. These are appended to the candidate list without cross-section deduplication — the reranker handles deduplication at selection time, ensuring every section receives a complete and uncontaminated candidate list.
+00156 | Heading3     | 4.2.4 LLM Reranker and Selector
+00157 | -            | The LLM reranker (GPT-4.1-nano) is called for every template section with all top-K candidates. The SELECT_PROMPT enforces a strict three-tier priority: (1) discard candidates whose section numbers differ from the target section; (2) among remaining candidates, prefer the one whose heading text most closely matches the template heading; (3) use content relevance only as a final tiebreaker. The selected chunk's text is inserted verbatim into the template — no rewriting occurs. A used-chunks set prevents the same chunk text from being selected for multiple sections. When all candidates have been used by earlier sections, a heading-matched chunk (score ≥ 1.0) is reused rather than falling back to an incorrect candidate, because structural heading match correctness supersedes deduplication.
+00158 | Heading3     | 4.2.5 Synthesis Module
+00159 | -            | The synthesis module is activated only when no heading match is found in the corpus and the top candidate's cosine similarity score falls below 0.65. The top-3 semantically retrieved chunk texts are concatenated as context and provided to the LLM with a strictly constrained prompt: use only the provided reference content, do not invent facts or specifications, output plain prose, maximum five sentences. The synthesised output is tagged with method: synthesise_llm in the metadata annotation, making synthesised sections visually distinguishable from retrieved ones in the output document.
+00160 | Heading3     | 4.2.6 Template Filler
+00161 | -            | The template filler walks the output DOCX paragraph list sequentially. For each heading in the selection results, it locates the placeholder paragraph immediately following that heading in the template and replaces its content with the selected or synthesised text. The filler tracks which paragraph indices have already been filled to correctly handle duplicate heading texts across template parts — for example, both Part A (SOP) and Part C (ICH) contain headings 11.2 and 11.3 with identical text. A metadata annotation recording source document, similarity score, and fill method is inserted below each filled section in small grey italic text.
+00162 | -            | Chapter 5
+00163 | -            | METHODOLOGY
+00164 | -            | This chapter describes the step-by-step methodology followed to implement the RAG-based template population pipeline, including the algorithm, the two operational modes, and the evaluation procedure.
+00165 | Heading2     | 5.1 Data Collection and Preprocessing
+00166 | -            | Three authoritative reference documents are used as the primary data sources: (1) sop_equipment_validation.docx — a pharmaceutical equipment qualification SOP containing 40 sections across IQ, OQ, PQ, change control, CAPA, and documentation; (2) cfr_part211_reference.docx — 21 CFR Part 211 GMP regulations for finished pharmaceuticals; (3) ich_guidelines_reference.docx — ICH Q7, Q9, and Q10 guidelines covering GMP for APIs, quality risk management, and pharmaceutical quality systems. All three documents are provided in DOCX format with proper heading styles applied, which the hierarchical chunker relies on for accurate section boundary detection.
+00167 | -            | The validation template is a DOCX file with 85 headings styled as Heading 1, Heading 2, and Heading 3, with placeholder text under each leaf heading describing the expected content. The template is divided into three parts corresponding to the three reference documents.
+00168 | Heading2     | 5.2 Semantic Embedding and Vector Indexing
+00169 | -            | Each chunk's body text is encoded using BAAI/bge-base-en-v1.5 with batch size 64 and L2 normalisation enabled. The sentence transformer produces 768-dimensional dense vectors. These vectors are stored in a FAISS IndexIDMap wrapping an IndexFlatIP base index, enabling exact inner-product similarity search equivalent to cosine similarity on normalised vectors. The FAISS index and chunk metadata are serialised to disk using pickle and the FAISS write_index function. The embedding model name is also stored alongside the index — if the model changes, the system detects the mismatch on load and triggers a full rebuild.
+00170 | Heading2     | 5.3 Top-K Retrieval of Candidates
+00171 | -            | For each template heading, the retrieval query is constructed by concatenating the heading text with the placeholder description after stripping square brackets. This augmented query is significantly more informative than the heading alone, especially for short or abstract section titles. The FAISS index is searched with k = TOP_K × 2 (over-fetching) to ensure a sufficient pool of candidates for LLM selection. The best-matching source document is identified once before the retrieval loop by counting how many template headings have exact matches in each reference document's chunk set — this source receives structural heading match priority.
+00172 | Heading2     | 5.4 LLM-Assisted Selection and Two-Mode Decision
+00173 | -            | The reranker applies a score-based decision rule for each section. If the top candidate has a structural heading match (score 1.0) or multiple candidates are available, the LLM is invoked to select the best candidate. The LLM call uses a JSON-structured response format with three enforced selection rules as described in the architecture chapter. If synthesis is needed (no heading match and score < 0.65), the LLM receives the top-3 chunks as context and generates a new paragraph constrained to that content.
+00174 | Heading2     | 5.5 Algorithm
+00175 | -            | The complete pipeline is summarised in the following algorithm:
+00176 | -            | Algorithm: RAG-Based Regulatory Template Population
+00177 | -            | Input:  Reference documents D = {SOP, CFR, ICH}, Template T
+00178 | -            | Output: Populated template T'
+00179 | -            | 1.  For each document Dᵢ ∈ D:
+00180 | -            | Parse using heading styles → hierarchical chunks C
+00181 | -            | For each chunk c ∈ C: embed(c.text) → vector vc
+00182 | -            | Store (vc, c.metadata) in FAISS index
+00183 | -            | 2.  Extract headings H and placeholders P from T
+00184 | -            | best_source ← argmax source with most heading overlaps with H
+00185 | -            | 3.  For each heading hᵢ ∈ H:
+00186 | -            | Step A — Structural heading match:
+00187 | -            | Search chunks in best_source for match to hᵢ
+00188 | -            | (section number must match; ≥60% keyword overlap)
+00189 | -            | If found: candidate_1 ← matched chunk  (score = 1.0)
+00190 | -            | Step B — Semantic search:
+00191 | -            | query ← hᵢ + pᵢ  (heading + placeholder text)
+00192 | -            | candidates ← [candidate_1] + FAISS.search(query, k=TOP_K×2)
+00193 | -            | Step C — LLM decision:
+00194 | -            | If score(candidate_1) ≥ 1.0 or |candidates| > 1:
+00195 | -            | selected ← LLM.select(hᵢ, candidates, pᵢ)
+00196 | -            | method   ← 'extract_llm'
+00197 | -            | Elif top_score < 0.65:
+00198 | -            | selected ← LLM.synthesise(hᵢ, candidates[:3], pᵢ)
+00199 | -            | method   ← 'synthesise_llm'
+00200 | -            | Else:
+00201 | -            | selected ← candidates[0]
+00202 | -            | method   ← 'extract_top1'
+00203 | -            | Step D — Template population:
+00204 | -            | Replace placeholder under hᵢ in T with selected.text
+00205 | -            | Append annotation: (source, score, method)
+00206 | -            | 4.  Save populated template T'
+00207 | -            | 5.  Evaluate T' vs ground_truth using ROUGE-L and BERTScore
+00208 | Heading2     | 5.6 Evaluation
+00209 | -            | The system is evaluated against a ground-truth document derived directly from the three reference files. For each template heading, the ground-truth text is the exact body text of the corresponding section in the reference document. Fill quality is measured using two metrics: ROUGE-L measures lexical n-gram overlap between the filled text and ground truth; BERTScore F1 measures semantic similarity using distilbert-base-uncased embeddings. Section-level accuracy is computed using a ROUGE-L threshold of 0.30. Results across 63 evaluated sections are shown below:
+00210 | -            | Metric
+00211 | -            | Score
+00212 | -            | Mean ROUGE-L
+00213 | -            | 0.9431
+00214 | -            | Mean BERTScore F1
+00215 | -            | 0.9867
+00216 | -            | Correct sections (ROUGE-L ≥ 0.30)
+00217 | -            | 60 / 63 (95.2%)
+00218 | -            | Partial sections (0.10 – 0.30)
+00219 | -            | 3 / 63 (4.8%)
+00220 | -            | Wrong sections (< 0.10)
+00221 | -            | 0 / 63 (0%)
+00222 | -            | Total sections evaluated
+00223 | -            | 63
+00224 | -            | 60 out of 63 sections achieve ROUGE-L 1.0 and BERTScore 1.0, representing perfect verbatim extraction. The 3 partial sections are: 11.2 and 11.3, where SOP and ICH use slightly different wording for the same section (BERTScores of 0.88 and 0.91 confirm semantic correctness); and 12.3, where the LLM selected the ICH chunk over the SOP chunk due to section-number enforcement not being strict enough. Zero sections are completely wrong (ROUGE-L < 0.10).

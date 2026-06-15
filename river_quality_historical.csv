@@ -1,0 +1,264 @@
+id,city,river,station,timestamp,parameter,value,unit
+1,Patna,Ganga,Unknown,2022-06-01T12:00:00Z,ph,7.640000000000001,unit
+2,Patna,Ganga,Unknown,2022-06-01T12:00:00Z,bod,1.7,mg/L
+3,Patna,Ganga,Unknown,2022-06-01T12:00:00Z,nitrate,10.29,mg/L
+4,Patna,Ganga,Unknown,2022-06-01T12:00:00Z,fecal_coliforms,4.0,unit
+5,Patna,Ganga,Unknown,2022-06-01T12:00:00Z,total_coliforms,69.5,unit
+6,Patna,Ganga,Unknown,2022-06-01T12:00:00Z,fluoride,0.265,mg/L
+7,Patna,Ganga,Unknown,2022-06-01T12:00:00Z,arsenic,0.0005,mg/L
+45,Muzaffarpur,Gandak,Unknown,2022-06-01T12:00:00Z,ph,7.15,unit
+46,Muzaffarpur,Gandak,Unknown,2022-06-01T12:00:00Z,nitrate,0.31,mg/L
+47,Muzaffarpur,Gandak,Unknown,2022-06-01T12:00:00Z,fecal_coliforms,130.0,unit
+48,Muzaffarpur,Gandak,Unknown,2022-06-01T12:00:00Z,total_coliforms,150.0,unit
+49,Muzaffarpur,Gandak,Unknown,2022-06-01T12:00:00Z,fluoride,0.62,mg/L
+54,Delhi,Yamuna,Unknown,2022-06-01T12:00:00Z,ph,7.6,unit
+56,Delhi,Yamuna,Unknown,2022-06-01T12:00:00Z,nitrate,0.45,mg/L
+91,Delhi,Yamuna,Unknown,2022-06-01T12:00:00Z,fluoride,0.5,mg/L
+132,Faridabad,Yamuna,Unknown,2022-06-01T12:00:00Z,ph,7.1,unit
+133,Faridabad,Yamuna,Unknown,2022-06-01T12:00:00Z,fluoride,0.7,mg/L
+134,Gurugram,Yamuna,Unknown,2022-06-01T12:00:00Z,ph,7.05,unit
+135,Gurugram,Yamuna,Unknown,2022-06-01T12:00:00Z,total_coliforms,750.0,unit
+137,Gurugram,Yamuna,Unknown,2022-06-01T12:00:00Z,fluoride,0.9,mg/L
+142,Byrnihat,Umiam,Unknown,2022-06-01T12:00:00Z,ph,6.3,unit
+143,Byrnihat,Umiam,Unknown,2022-06-01T12:00:00Z,bod,1.4,mg/L
+144,Byrnihat,Umiam,Unknown,2022-06-01T12:00:00Z,nitrate,1.62,mg/L
+145,Byrnihat,Umiam,Unknown,2022-06-01T12:00:00Z,total_coliforms,16.5,unit
+160,Mandi Gobindgarh,Sutlej,Unknown,2022-06-01T12:00:00Z,ph,7.4,unit
+161,Mandi Gobindgarh,Sutlej,Unknown,2022-06-01T12:00:00Z,nitrate,0.8,mg/L
+162,Mandi Gobindgarh,Sutlej,Unknown,2022-06-01T12:00:00Z,fluoride,0.55,mg/L
+169,Bhiwadi,Sahibi,Unknown,2022-06-01T12:00:00Z,ph,7.574999999999999,unit
+170,Bhiwadi,Sahibi,Unknown,2022-06-01T12:00:00Z,nitrate,2.42,mg/L
+171,Bhiwadi,Sahibi,Unknown,2022-06-01T12:00:00Z,fecal_coliforms,29.0,unit
+172,Bhiwadi,Sahibi,Unknown,2022-06-01T12:00:00Z,total_coliforms,71.0,unit
+173,Bhiwadi,Sahibi,Unknown,2022-06-01T12:00:00Z,fluoride,0.8,mg/L
+234,Agra,Yamuna,Unknown,2022-06-01T12:00:00Z,ph,7.705,unit
+235,Agra,Yamuna,Unknown,2022-06-01T12:00:00Z,bod,2.55,mg/L
+236,Agra,Yamuna,Unknown,2022-06-01T12:00:00Z,nitrate,5.74,mg/L
+237,Agra,Yamuna,Unknown,2022-06-01T12:00:00Z,total_coliforms,7.0,unit
+238,Loni,Hindon,Unknown,2022-06-01T12:00:00Z,ph,6.3,unit
+239,Loni,Hindon,Unknown,2022-06-01T12:00:00Z,nitrate,0.32,mg/L
+240,Ghaziabad,Hindon,Unknown,2022-06-01T12:00:00Z,ph,7.25,unit
+241,Ghaziabad,Hindon,Unknown,2022-06-01T12:00:00Z,bod,1.1,mg/L
+242,Ghaziabad,Hindon,Unknown,2022-06-01T12:00:00Z,nitrate,0.43,mg/L
+250,Agra,Yamuna,Unknown,2022-06-01T12:00:00Z,fluoride,0.4,mg/L
+252,Delhi,Yamuna,Unknown,2022-06-01T12:00:00Z,total_coliforms,21.0,unit
+253,Delhi,Yamuna,Unknown,2022-06-01T12:00:00Z,arsenic,0.043,mg/L
+254,Muzaffarnagar,Kali Nadi,Unknown,2022-06-01T12:00:00Z,ph,7.4,unit
+256,Kanpur,Ganga,Unknown,2023-06-01T12:00:00Z,ph,8.15,unit
+257,Kanpur,Ganga,Unknown,2023-06-01T12:00:00Z,bod,7.3,mg/L
+258,Kanpur,Ganga,Unknown,2023-06-01T12:00:00Z,nitrate,0.0,mg/L
+259,Kanpur,Ganga,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,2200.0,unit
+260,Kanpur,Ganga,Unknown,2023-06-01T12:00:00Z,total_coliforms,3700.0,unit
+276,Agra,Yamuna,Unknown,2023-06-01T12:00:00Z,ph,8.1,unit
+277,Agra,Yamuna,Unknown,2023-06-01T12:00:00Z,bod,2.8,mg/L
+278,Agra,Yamuna,Unknown,2023-06-01T12:00:00Z,nitrate,0.6799999999999999,mg/L
+279,Agra,Yamuna,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,685.0,unit
+280,Agra,Yamuna,Unknown,2023-06-01T12:00:00Z,total_coliforms,2050.0,unit
+286,Patna,Ganga,Unknown,2023-06-01T12:00:00Z,ph,7.800000000000001,unit
+287,Patna,Ganga,Unknown,2023-06-01T12:00:00Z,bod,1.6,mg/L
+288,Patna,Ganga,Unknown,2023-06-01T12:00:00Z,nitrate,0.32,mg/L
+289,Patna,Ganga,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,27550.0,unit
+290,Patna,Ganga,Unknown,2023-06-01T12:00:00Z,total_coliforms,46700.0,unit
+351,Sonipat,Yamuna,Unknown,2023-06-01T12:00:00Z,ph,8.2,unit
+352,Sonipat,Yamuna,Unknown,2023-06-01T12:00:00Z,bod,4.5,mg/L
+353,Sonipat,Yamuna,Unknown,2023-06-01T12:00:00Z,nitrate,1.325,mg/L
+354,Sonipat,Yamuna,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,1196.0,unit
+355,Sonipat,Yamuna,Unknown,2023-06-01T12:00:00Z,total_coliforms,2585.0,unit
+356,Delhi,Yamuna,Unknown,2023-06-01T12:00:00Z,ph,7.8,unit
+357,Delhi,Yamuna,Unknown,2023-06-01T12:00:00Z,bod,8.5,mg/L
+358,Delhi,Yamuna,Unknown,2023-06-01T12:00:00Z,nitrate,1.315,mg/L
+359,Delhi,Yamuna,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,1300100.0,unit
+360,Delhi,Yamuna,Unknown,2023-06-01T12:00:00Z,total_coliforms,3527000.0,unit
+387,Ghaziabad,Hindon,Unknown,2023-06-01T12:00:00Z,ph,6.9,unit
+388,Ghaziabad,Hindon,Unknown,2023-06-01T12:00:00Z,bod,18.0,mg/L
+389,Ghaziabad,Hindon,Unknown,2023-06-01T12:00:00Z,nitrate,0.48,mg/L
+390,Ghaziabad,Hindon,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,260000.0,unit
+391,Ghaziabad,Hindon,Unknown,2023-06-01T12:00:00Z,total_coliforms,565000.0,unit
+397,Noida,Yamuna,Unknown,2023-06-01T12:00:00Z,ph,7.55,unit
+398,Noida,Yamuna,Unknown,2023-06-01T12:00:00Z,bod,18.5,mg/L
+399,Noida,Yamuna,Unknown,2023-06-01T12:00:00Z,nitrate,0.31,mg/L
+400,Noida,Yamuna,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,1815000.0,unit
+401,Noida,Yamuna,Unknown,2023-06-01T12:00:00Z,total_coliforms,2155000.0,unit
+407,Loni,Hindon,Unknown,2023-06-01T12:00:00Z,ph,7.65,unit
+408,Loni,Hindon,Unknown,2023-06-01T12:00:00Z,bod,2.3,mg/L
+409,Loni,Hindon,Unknown,2023-06-01T12:00:00Z,nitrate,0.0,mg/L
+410,Loni,Hindon,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,900.0,unit
+411,Loni,Hindon,Unknown,2023-06-01T12:00:00Z,total_coliforms,1350.0,unit
+412,Muzaffarpur,Gandak,Unknown,2023-06-01T12:00:00Z,ph,7.699999999999999,unit
+413,Muzaffarpur,Gandak,Unknown,2023-06-01T12:00:00Z,bod,1.8,mg/L
+414,Muzaffarpur,Gandak,Unknown,2023-06-01T12:00:00Z,nitrate,0.315,mg/L
+415,Muzaffarpur,Gandak,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,47150.0,unit
+416,Muzaffarpur,Gandak,Unknown,2023-06-01T12:00:00Z,total_coliforms,81650.0,unit
+472,Patna,Ganga,Unknown,2024-06-01T12:00:00Z,ph,7.47,unit
+473,Patna,Ganga,Unknown,2024-06-01T12:00:00Z,bod,2.3,mg/L
+474,Patna,Ganga,Unknown,2024-06-01T12:00:00Z,nitrate,6.665,mg/L
+475,Patna,Ganga,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,1.8,unit
+476,Patna,Ganga,Unknown,2024-06-01T12:00:00Z,total_coliforms,3.0,unit
+477,Patna,Ganga,Unknown,2024-06-01T12:00:00Z,fluoride,0.47,mg/L
+478,Patna,Ganga,Unknown,2024-06-01T12:00:00Z,arsenic,0.001,mg/L
+524,Muzaffarpur,Gandak,Unknown,2024-06-01T12:00:00Z,ph,7.154999999999999,unit
+525,Muzaffarpur,Gandak,Unknown,2024-06-01T12:00:00Z,bod,1.0,mg/L
+526,Muzaffarpur,Gandak,Unknown,2024-06-01T12:00:00Z,nitrate,0.3,mg/L
+527,Muzaffarpur,Gandak,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,1.8,unit
+528,Muzaffarpur,Gandak,Unknown,2024-06-01T12:00:00Z,total_coliforms,1.8,unit
+529,Muzaffarpur,Gandak,Unknown,2024-06-01T12:00:00Z,fluoride,0.54,mg/L
+536,Delhi,Yamuna,Unknown,2024-06-01T12:00:00Z,ph,7.9,unit
+537,Delhi,Yamuna,Unknown,2024-06-01T12:00:00Z,nitrate,0.3,mg/L
+622,Faridabad,Yamuna,Unknown,2024-06-01T12:00:00Z,ph,7.0,unit
+623,Faridabad,Yamuna,Unknown,2024-06-01T12:00:00Z,bod,1.0,mg/L
+624,Faridabad,Yamuna,Unknown,2024-06-01T12:00:00Z,nitrate,0.3,mg/L
+625,Faridabad,Yamuna,Unknown,2024-06-01T12:00:00Z,fluoride,0.8,mg/L
+626,Gurugram,Yamuna,Unknown,2024-06-01T12:00:00Z,ph,7.2,unit
+627,Gurugram,Yamuna,Unknown,2024-06-01T12:00:00Z,bod,1.0,mg/L
+628,Gurugram,Yamuna,Unknown,2024-06-01T12:00:00Z,nitrate,0.3,mg/L
+629,Gurugram,Yamuna,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,1.8,unit
+630,Gurugram,Yamuna,Unknown,2024-06-01T12:00:00Z,total_coliforms,1.8,unit
+631,Gurugram,Yamuna,Unknown,2024-06-01T12:00:00Z,fluoride,0.2,mg/L
+666,Byrnihat,Umiam,Unknown,2024-06-01T12:00:00Z,ph,6.65,unit
+667,Byrnihat,Umiam,Unknown,2024-06-01T12:00:00Z,bod,1.05,mg/L
+668,Byrnihat,Umiam,Unknown,2024-06-01T12:00:00Z,nitrate,0.525,mg/L
+669,Byrnihat,Umiam,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,1.8,unit
+670,Byrnihat,Umiam,Unknown,2024-06-01T12:00:00Z,total_coliforms,1.8,unit
+671,Byrnihat,Umiam,Unknown,2024-06-01T12:00:00Z,fluoride,0.2,mg/L
+678,Mandi Gobindgarh,Sutlej,Unknown,2024-06-01T12:00:00Z,ph,7.35,unit
+679,Mandi Gobindgarh,Sutlej,Unknown,2024-06-01T12:00:00Z,bod,1.0,mg/L
+680,Mandi Gobindgarh,Sutlej,Unknown,2024-06-01T12:00:00Z,nitrate,0.35,mg/L
+681,Mandi Gobindgarh,Sutlej,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,1.8,unit
+682,Mandi Gobindgarh,Sutlej,Unknown,2024-06-01T12:00:00Z,total_coliforms,1.8,unit
+683,Mandi Gobindgarh,Sutlej,Unknown,2024-06-01T12:00:00Z,fluoride,0.2,mg/L
+684,Mandi Gobindgarh,Sutlej,Unknown,2024-06-01T12:00:00Z,arsenic,0.00049,mg/L
+692,Bhiwadi,Sahibi,Unknown,2024-06-01T12:00:00Z,ph,7.75,unit
+693,Bhiwadi,Sahibi,Unknown,2024-06-01T12:00:00Z,nitrate,1.94,mg/L
+694,Bhiwadi,Sahibi,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,4.0,unit
+695,Bhiwadi,Sahibi,Unknown,2024-06-01T12:00:00Z,total_coliforms,9.0,unit
+696,Bhiwadi,Sahibi,Unknown,2024-06-01T12:00:00Z,fluoride,0.685,mg/L
+772,Agra,Yamuna,Unknown,2024-06-01T12:00:00Z,ph,7.35,unit
+773,Agra,Yamuna,Unknown,2024-06-01T12:00:00Z,bod,2.6500000000000004,mg/L
+774,Agra,Yamuna,Unknown,2024-06-01T12:00:00Z,nitrate,0.33,mg/L
+775,Agra,Yamuna,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,2.75,unit
+776,Agra,Yamuna,Unknown,2024-06-01T12:00:00Z,total_coliforms,5.5,unit
+777,Agra,Yamuna,Unknown,2024-06-01T12:00:00Z,fluoride,0.2,mg/L
+778,Loni,Hindon,Unknown,2024-06-01T12:00:00Z,ph,6.04,unit
+779,Loni,Hindon,Unknown,2024-06-01T12:00:00Z,bod,1.0,mg/L
+780,Loni,Hindon,Unknown,2024-06-01T12:00:00Z,nitrate,0.32,mg/L
+781,Loni,Hindon,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,1.8,unit
+782,Loni,Hindon,Unknown,2024-06-01T12:00:00Z,total_coliforms,1.8,unit
+783,Loni,Hindon,Unknown,2024-06-01T12:00:00Z,fluoride,0.2,mg/L
+784,Loni,Hindon,Unknown,2024-06-01T12:00:00Z,arsenic,0.00049,mg/L
+785,Ghaziabad,Hindon,Unknown,2024-06-01T12:00:00Z,ph,6.9399999999999995,unit
+786,Ghaziabad,Hindon,Unknown,2024-06-01T12:00:00Z,bod,1.5,mg/L
+787,Ghaziabad,Hindon,Unknown,2024-06-01T12:00:00Z,nitrate,0.545,mg/L
+788,Ghaziabad,Hindon,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,1.8,unit
+789,Ghaziabad,Hindon,Unknown,2024-06-01T12:00:00Z,total_coliforms,1.8,unit
+790,Ghaziabad,Hindon,Unknown,2024-06-01T12:00:00Z,fluoride,0.2,mg/L
+815,Agra,Yamuna,Unknown,2024-06-01T12:00:00Z,arsenic,0.00049,mg/L
+818,Delhi,Yamuna,Unknown,2024-06-01T12:00:00Z,arsenic,0.053,mg/L
+819,Muzaffarnagar,Kali Nadi,Unknown,2024-06-01T12:00:00Z,ph,7.55,unit
+820,Muzaffarnagar,Kali Nadi,Unknown,2024-06-01T12:00:00Z,bod,1.0,mg/L
+821,Muzaffarnagar,Kali Nadi,Unknown,2024-06-01T12:00:00Z,nitrate,0.0,mg/L
+822,Muzaffarnagar,Kali Nadi,Unknown,2024-06-01T12:00:00Z,arsenic,0.0023,mg/L
+825,Byrnihat,Umiam,Unknown,2022-06-01T12:00:00Z,fecal_coliforms,240.0,unit
+828,Loni,Hindon,Unknown,2022-06-01T12:00:00Z,bod,1.1,mg/L
+829,Loni,Hindon,Unknown,2022-06-01T12:00:00Z,fecal_coliforms,22.0,unit
+830,Loni,Hindon,Unknown,2022-06-01T12:00:00Z,total_coliforms,70.0,unit
+831,Byrnihat,Umiam,Unknown,2023-06-01T12:00:00Z,ph,7.199999999999999,unit
+832,Byrnihat,Umiam,Unknown,2023-06-01T12:00:00Z,do,7.5,mg/L
+833,Byrnihat,Umiam,Unknown,2023-06-01T12:00:00Z,bod,2.15,mg/L
+834,Byrnihat,Umiam,Unknown,2023-06-01T12:00:00Z,nitrate,0.62,mg/L
+835,Byrnihat,Umiam,Unknown,2023-06-01T12:00:00Z,fecal_coliforms,480.0,unit
+836,Byrnihat,Umiam,Unknown,2023-06-01T12:00:00Z,total_coliforms,3200.0,unit
+838,Loni,Hindon,Unknown,2023-06-01T12:00:00Z,do,6.25,mg/L
+847,Hanumangarh,Ghaggar,Unknown,2024-06-01T12:00:00Z,ph,8.45,unit
+848,Hanumangarh,Ghaggar,Unknown,2024-06-01T12:00:00Z,bod,9.0,mg/L
+849,Hanumangarh,Ghaggar,Unknown,2024-06-01T12:00:00Z,nitrate,5.31,mg/L
+850,Hanumangarh,Ghaggar,Unknown,2024-06-01T12:00:00Z,fecal_coliforms,9300.0,unit
+851,Hanumangarh,Ghaggar,Unknown,2024-06-01T12:00:00Z,total_coliforms,49000.0,unit
+2380,Patna,Ganga,None,2022-06-01T12:00:00Z,ph,7.640000000000001,unit
+2381,Patna,Ganga,None,2022-06-01T12:00:00Z,bod,1.7,mg/L
+2382,Patna,Ganga,None,2022-06-01T12:00:00Z,nitrate,10.29,mg/L
+2383,Patna,Ganga,None,2022-06-01T12:00:00Z,fecal_coliforms,4.0,unit
+2384,Patna,Ganga,None,2022-06-01T12:00:00Z,total_coliforms,69.5,unit
+2385,Patna,Ganga,None,2022-06-01T12:00:00Z,fluoride,0.265,mg/L
+2386,Patna,Ganga,None,2022-06-01T12:00:00Z,arsenic,0.0005,mg/L
+2518,Muzaffarpur,Gandak,None,2022-06-01T12:00:00Z,ph,7.15,unit
+2519,Muzaffarpur,Gandak,None,2022-06-01T12:00:00Z,nitrate,0.31,mg/L
+2520,Muzaffarpur,Gandak,None,2022-06-01T12:00:00Z,fecal_coliforms,130.0,unit
+2521,Muzaffarpur,Gandak,None,2022-06-01T12:00:00Z,total_coliforms,150.0,unit
+2522,Muzaffarpur,Gandak,None,2022-06-01T12:00:00Z,fluoride,0.62,mg/L
+2578,Delhi,Yamuna,None,2022-06-01T12:00:00Z,ph,7.6,unit
+2580,Delhi,Yamuna,None,2022-06-01T12:00:00Z,nitrate,0.45,mg/L
+2615,Delhi,Yamuna,None,2022-06-01T12:00:00Z,fluoride,0.5,mg/L
+2656,Faridabad,Yamuna,None,2022-06-01T12:00:00Z,ph,7.1,unit
+2657,Faridabad,Yamuna,None,2022-06-01T12:00:00Z,fluoride,0.7,mg/L
+2658,Gurugram,Yamuna,None,2022-06-01T12:00:00Z,ph,7.05,unit
+2659,Gurugram,Yamuna,None,2022-06-01T12:00:00Z,total_coliforms,750.0,unit
+2661,Gurugram,Yamuna,None,2022-06-01T12:00:00Z,fluoride,0.9,mg/L
+2674,Byrnihat,Umiam,None,2022-06-01T12:00:00Z,ph,6.3,unit
+2675,Byrnihat,Umiam,None,2022-06-01T12:00:00Z,bod,1.4,mg/L
+2676,Byrnihat,Umiam,None,2022-06-01T12:00:00Z,nitrate,1.62,mg/L
+2677,Byrnihat,Umiam,None,2022-06-01T12:00:00Z,total_coliforms,16.5,unit
+2692,Mandi Gobindgarh,Sutlej,None,2022-06-01T12:00:00Z,ph,7.4,unit
+2693,Mandi Gobindgarh,Sutlej,None,2022-06-01T12:00:00Z,nitrate,0.8,mg/L
+2694,Mandi Gobindgarh,Sutlej,None,2022-06-01T12:00:00Z,fluoride,0.55,mg/L
+2701,Bhiwadi,Sahibi,None,2022-06-01T12:00:00Z,ph,7.574999999999999,unit
+2702,Bhiwadi,Sahibi,None,2022-06-01T12:00:00Z,nitrate,2.42,mg/L
+2703,Bhiwadi,Sahibi,None,2022-06-01T12:00:00Z,fecal_coliforms,29.0,unit
+2704,Bhiwadi,Sahibi,None,2022-06-01T12:00:00Z,total_coliforms,71.0,unit
+2705,Bhiwadi,Sahibi,None,2022-06-01T12:00:00Z,fluoride,0.8,mg/L
+2766,Agra,Yamuna,None,2022-06-01T12:00:00Z,ph,7.705,unit
+2767,Agra,Yamuna,None,2022-06-01T12:00:00Z,bod,2.55,mg/L
+2768,Agra,Yamuna,None,2022-06-01T12:00:00Z,nitrate,5.74,mg/L
+2769,Agra,Yamuna,None,2022-06-01T12:00:00Z,total_coliforms,7.0,unit
+2776,Loni,Hindon,None,2022-06-01T12:00:00Z,ph,6.3,unit
+2777,Loni,Hindon,None,2022-06-01T12:00:00Z,nitrate,0.32,mg/L
+2778,Ghaziabad,Hindon,None,2022-06-01T12:00:00Z,ph,7.25,unit
+2779,Ghaziabad,Hindon,None,2022-06-01T12:00:00Z,bod,1.1,mg/L
+2780,Ghaziabad,Hindon,None,2022-06-01T12:00:00Z,nitrate,0.43,mg/L
+2794,Agra,Yamuna,None,2022-06-01T12:00:00Z,fluoride,0.4,mg/L
+2796,Delhi,Yamuna,None,2022-06-01T12:00:00Z,total_coliforms,21.0,unit
+2797,Delhi,Yamuna,None,2022-06-01T12:00:00Z,arsenic,0.043,mg/L
+2798,Muzaffarnagar,Kali Nadi,None,2022-06-01T12:00:00Z,ph,7.4,unit
+3343,Agra,Yamuna,Unknown,2023-06-01T12:00:00Z,do,7.05,mg/L
+3664,Patna,Ganga,None,2022-06-01T12:00:00Z,tds,1344.0,mg/L
+3720,Muzaffarpur,Gandak,None,2022-06-01T12:00:00Z,tds,704.0,mg/L
+3728,Delhi,Yamuna,None,2022-06-01T12:00:00Z,tds,903.5,mg/L
+3858,Faridabad,Yamuna,None,2022-06-01T12:00:00Z,tds,650.0,mg/L
+3862,Gurugram,Yamuna,None,2022-06-01T12:00:00Z,tds,755.0,mg/L
+3955,Byrnihat,Umiam,None,2022-06-01T12:00:00Z,tds,93.0,mg/L
+3990,Mandi Gobindgarh,Sutlej,None,2022-06-01T12:00:00Z,tds,556.0,mg/L
+4010,Bhiwadi,Sahibi,None,2022-06-01T12:00:00Z,tds,994.0,mg/L
+4105,Agra,Yamuna,None,2022-06-01T12:00:00Z,tds,412.0,mg/L
+4108,Loni,Hindon,None,2022-06-01T12:00:00Z,tds,57.0,mg/L
+4112,Ghaziabad,Hindon,None,2022-06-01T12:00:00Z,tds,911.5,mg/L
+4130,Muzaffarnagar,Kali Nadi,None,2022-06-01T12:00:00Z,tds,384.0,mg/L
+4366,Kanpur,Ganga,Unknown,2023-06-01T12:00:00Z,do,8.7,mg/L
+4402,Patna,Ganga,Unknown,2023-06-01T12:00:00Z,do,8.35,mg/L
+4480,Sonipat,Yamuna,Unknown,2023-06-01T12:00:00Z,do,7.449999999999999,mg/L
+4486,Delhi,Yamuna,Unknown,2023-06-01T12:00:00Z,do,7.699999999999999,mg/L
+4524,Ghaziabad,Hindon,Unknown,2023-06-01T12:00:00Z,do,3.3,mg/L
+4536,Noida,Yamuna,Unknown,2023-06-01T12:00:00Z,do,2.75,mg/L
+4558,Muzaffarpur,Gandak,Unknown,2023-06-01T12:00:00Z,do,7.85,mg/L
+4667,Patna,Ganga,Unknown,2024-06-01T12:00:00Z,tds,932.0,mg/L
+4727,Muzaffarpur,Gandak,Unknown,2024-06-01T12:00:00Z,tds,590.0,mg/L
+4738,Delhi,Yamuna,Unknown,2024-06-01T12:00:00Z,tds,4360.0,mg/L
+4868,Faridabad,Yamuna,Unknown,2024-06-01T12:00:00Z,tds,695.0,mg/L
+4875,Gurugram,Yamuna,Unknown,2024-06-01T12:00:00Z,tds,816.0,mg/L
+4922,Byrnihat,Umiam,Unknown,2024-06-01T12:00:00Z,tds,81.5,mg/L
+4936,Mandi Gobindgarh,Sutlej,Unknown,2024-06-01T12:00:00Z,tds,553.0,mg/L
+4951,Bhiwadi,Sahibi,Unknown,2024-06-01T12:00:00Z,tds,553.0,mg/L
+5048,Agra,Yamuna,Unknown,2024-06-01T12:00:00Z,tds,1809.0,mg/L
+5055,Loni,Hindon,Unknown,2024-06-01T12:00:00Z,tds,54.0,mg/L
+5063,Ghaziabad,Hindon,Unknown,2024-06-01T12:00:00Z,tds,2014.5,mg/L
+5101,Muzaffarnagar,Kali Nadi,Unknown,2024-06-01T12:00:00Z,tds,365.0,mg/L
+6271,Patna,Ganga,Unknown,2022-06-01T12:00:00Z,tds,1344.0,mg/L
+6323,Muzaffarpur,Gandak,Unknown,2022-06-01T12:00:00Z,tds,704.0,mg/L
+6331,Delhi,Yamuna,Unknown,2022-06-01T12:00:00Z,tds,903.5,mg/L
+6453,Faridabad,Yamuna,Unknown,2022-06-01T12:00:00Z,tds,650.0,mg/L
+6457,Gurugram,Yamuna,Unknown,2022-06-01T12:00:00Z,tds,755.0,mg/L
+6471,Byrnihat,Umiam,Unknown,2022-06-01T12:00:00Z,tds,93.0,mg/L
+6488,Mandi Gobindgarh,Sutlej,Unknown,2022-06-01T12:00:00Z,tds,556.0,mg/L
+6502,Bhiwadi,Sahibi,Unknown,2022-06-01T12:00:00Z,tds,994.0,mg/L
+6580,Agra,Yamuna,Unknown,2022-06-01T12:00:00Z,tds,412.0,mg/L
+6583,Loni,Hindon,Unknown,2022-06-01T12:00:00Z,tds,57.0,mg/L
+6587,Ghaziabad,Hindon,Unknown,2022-06-01T12:00:00Z,tds,911.5,mg/L
+6605,Muzaffarnagar,Kali Nadi,Unknown,2022-06-01T12:00:00Z,tds,384.0,mg/L

@@ -1,0 +1,276 @@
+{
+  "air_history": {
+    "rows": 1428714,
+    "cities": 87,
+    "last_update_min_max": [
+      "2023-03-26T00:00",
+      "2026-06-10T12:00"
+    ],
+    "pollutants": {
+      "carbon_monoxide": 204102,
+      "composite_aqi": 204102,
+      "nitrogen_dioxide": 204102,
+      "ozone": 204102,
+      "pm10": 204102,
+      "pm2_5": 204102,
+      "sulphur_dioxide": 204102
+    },
+    "nulls_key": {
+      "city": 0,
+      "state": 0,
+      "last_update": 0,
+      "pollutant_id": 0,
+      "avg_value": 0,
+      "unit": 0
+    },
+    "negative_values": {
+      "min_value": 0,
+      "max_value": 0,
+      "avg_value": 0
+    },
+    "duplicates_city_time_pollutant": 0,
+    "raw_reference_cap_flags": {
+      "pm10": 2839
+    }
+  },
+  "air_daily_summary": {
+    "rows": 714357,
+    "cities": 87,
+    "date_min_max": [
+      "2023-03-26",
+      "2026-06-10"
+    ],
+    "pollutants": {
+      "carbon_monoxide": 102051,
+      "composite_aqi": 102051,
+      "nitrogen_dioxide": 102051,
+      "ozone": 102051,
+      "pm10": 102051,
+      "pm2_5": 102051,
+      "sulphur_dioxide": 102051
+    },
+    "nulls_key": {
+      "city": 0,
+      "date": 0,
+      "pollutant_id": 0,
+      "daily_mean": 0,
+      "unit": 0
+    },
+    "negative_values": {
+      "daily_min": 0,
+      "daily_max": 0,
+      "daily_mean": 0
+    },
+    "duplicates_city_date_pollutant": 0
+  },
+  "air_daily_clean": {
+    "rows": 714357,
+    "cities": 87,
+    "date_min_max": [
+      "2023-03-26",
+      "2026-06-10"
+    ],
+    "pollutants": {
+      "carbon_monoxide": 102051,
+      "composite_aqi": 102051,
+      "nitrogen_dioxide": 102051,
+      "ozone": 102051,
+      "pm10": 102051,
+      "pm2_5": 102051,
+      "sulphur_dioxide": 102051
+    },
+    "nulls_key": {
+      "city": 0,
+      "date": 0,
+      "pollutant_id": 0,
+      "clean_daily_mean": 0,
+      "unit": 0
+    },
+    "negative_values": {
+      "clean_daily_min": 0,
+      "clean_daily_max": 0,
+      "clean_daily_mean": 0
+    },
+    "duplicates_city_date_pollutant": 0,
+    "cleaning_flags": {
+      "cpcb_cap_applied_rows": 1577,
+      "robust_outlier_flag_rows": 506
+    },
+    "clean_reference_cap_flags": {
+      "pm10": 1361
+    }
+  },
+  "weather_history": {
+    "rows": 8141120,
+    "cities": 87,
+    "timestamp_min_max": [
+      "2020-01-01T00:00",
+      "2026-06-10T18:00"
+    ],
+    "variables": {
+      "apparent_temperature": 814112,
+      "cloud_cover": 814112,
+      "precipitation": 814112,
+      "pressure_msl": 814112,
+      "rain": 814112,
+      "relative_humidity_2m": 814112,
+      "temperature_2m": 814112,
+      "wind_direction_10m": 814112,
+      "wind_gusts_10m": 814112,
+      "wind_speed_10m": 814112
+    },
+    "nulls_key": {
+      "city": 0,
+      "timestamp": 0,
+      "variable_id": 0,
+      "value": 0,
+      "unit": 0
+    },
+    "negative_value_flags_by_variable": {
+      "apparent_temperature": 1921,
+      "temperature_2m": 719
+    },
+    "duplicates_city_timestamp_variable": 0,
+    "range_flags_reference": {
+      "humidity_lt0_or_gt100": 0,
+      "precipitation_lt0": 0,
+      "wind_speed_lt0": 0,
+      "temperature_lt_minus60_or_gt60": 0,
+      "pressure_lt800_or_gt1100": 0
+    }
+  },
+  "weather_daily_summary": {
+    "rows": 2035280,
+    "cities": 87,
+    "date_min_max": [
+      "2020-01-01",
+      "2026-06-10"
+    ],
+    "variables": {
+      "apparent_temperature": 203528,
+      "cloud_cover": 203528,
+      "precipitation": 203528,
+      "pressure_msl": 203528,
+      "rain": 203528,
+      "relative_humidity_2m": 203528,
+      "temperature_2m": 203528,
+      "wind_direction_10m": 203528,
+      "wind_gusts_10m": 203528,
+      "wind_speed_10m": 203528
+    },
+    "nulls_key": {
+      "city": 0,
+      "date": 0,
+      "variable_id": 0,
+      "daily_mean": 0,
+      "unit": 0
+    },
+    "duplicates_city_date_variable": 0
+  },
+  "city_ghg_inventory": {
+    "rows": 15660,
+    "cities": 87,
+    "year_min_max": [
+      2021,
+      2025
+    ],
+    "gases": {
+      "ch4": 3915,
+      "co2": 3915,
+      "co2e_100yr": 3915,
+      "n2o": 3915
+    },
+    "nulls_key": {
+      "city": 0,
+      "inventory_year": 0,
+      "sector": 0,
+      "gas": 0,
+      "source": 0
+    },
+    "negative_values": {
+      "co2e_total_ton": 0,
+      "co2_ton": 0,
+      "ch4_ton": 0,
+      "n2o_ton": 0,
+      "hfc_ton": 0
+    },
+    "duplicates_city_year_sector_gas": 0
+  },
+  "city_ghg_timeseries": {
+    "rows": 20880,
+    "cities": 87,
+    "year_min_max": [
+      2021,
+      2025
+    ],
+    "gases": {
+      "ch4": 5220,
+      "co2": 5220,
+      "co2e_100yr": 5220,
+      "n2o": 5220
+    },
+    "nulls_key": {
+      "city": 0,
+      "inventory_year": 0,
+      "month": 0,
+      "sector": 0,
+      "gas": 0,
+      "emissions_quantity_ton": 0,
+      "source": 0
+    },
+    "negative_values": {
+      "emissions_quantity_ton": 0
+    },
+    "duplicates_city_year_month_sector_gas": 0
+  },
+  "water_history": {
+    "rows": 2418900,
+    "cities": 21,
+    "date_min_max": [
+      "2022-01-01T00:14:49Z",
+      "2025-12-30T23:48:19Z"
+    ],
+    "nulls_key": {
+      "city": 0,
+      "timestamp": 0,
+      "parameter": 0,
+      "value": 0
+    },
+    "negative_values": {
+      "value": 0
+    },
+    "duplicates_by_available_key": 0
+  },
+  "water_pdf_observations": {
+    "rows": 4764,
+    "cities": 61,
+    "date_min_max": [
+      "2022-06-01",
+      "2024-06-01"
+    ],
+    "nulls_key": {
+      "city": 0,
+      "observation_date": 0,
+      "parameter": 0,
+      "value": 0
+    },
+    "negative_values": {
+      "value": 0
+    },
+    "duplicates_by_available_key": 0
+  },
+  "water_pdf_wqi_summary": {
+    "rows": 141,
+    "cities": 61,
+    "date_min_max": [
+      "2022-06-01",
+      "2024-06-01"
+    ],
+    "nulls_key": {
+      "city": 0,
+      "observation_date": 0
+    },
+    "negative_values": {},
+    "duplicates_by_available_key": 0
+  }
+}

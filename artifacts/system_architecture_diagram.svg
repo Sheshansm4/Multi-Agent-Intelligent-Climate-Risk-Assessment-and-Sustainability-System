@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180">
+  <defs>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #1b1f24; }
+      .section { font: 700 16px Arial, sans-serif; fill: #1b1f24; }
+      .label { font: 600 13px Arial, sans-serif; fill: #1b1f24; }
+      .small { font: 500 12px Arial, sans-serif; fill: #2f3742; }
+      .box { rx: 12; ry: 12; stroke-width: 2; }
+      .group { fill: none; stroke: #9aa4b2; stroke-width: 2; stroke-dasharray: 8 6; rx: 14; ry: 14; }
+      .arrow { stroke: #44505f; stroke-width: 2.2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-opt { stroke: #6c5ce7; stroke-width: 2; fill: none; stroke-dasharray: 7 6; marker-end: url(#arrowhead2); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#44505f" />
+    </marker>
+    <marker id="arrowhead2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#6c5ce7" />
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#f6f8fb" />
+  <text x="900" y="45" text-anchor="middle" class="title">MAICRAS-India System Architecture</text>
+
+  <!-- External Data Sources -->
+  <rect x="40" y="80" width="520" height="250" class="group" />
+  <text x="56" y="105" class="section">External Data Sources</text>
+
+  <rect x="70" y="125" width="460" height="52" class="box" fill="#e8f4ff" stroke="#2a7fb8" />
+  <text x="300" y="157" text-anchor="middle" class="label">WAQI / OpenAQ / CPCB Air APIs</text>
+
+  <rect x="70" y="195" width="460" height="52" class="box" fill="#e8f4ff" stroke="#2a7fb8" />
+  <text x="300" y="227" text-anchor="middle" class="label">CPCB WQM / Data.gov / PDF Reports</text>
+
+  <rect x="70" y="265" width="460" height="52" class="box" fill="#e8f4ff" stroke="#2a7fb8" />
+  <text x="300" y="297" text-anchor="middle" class="label">NASA FIRMS Satellite Fire Data</text>
+
+  <!-- Knowledge Layer -->
+  <rect x="1240" y="80" width="520" height="360" class="group" />
+  <text x="1256" y="105" class="section">Knowledge and Memory Layer</text>
+
+  <rect x="1270" y="125" width="460" height="52" class="box" fill="#fff6de" stroke="#a57500" />
+  <text x="1500" y="157" text-anchor="middle" class="label">KB Builder + PDF Extractor + RAG Processor</text>
+
+  <rect x="1270" y="195" width="220" height="52" class="box" fill="#fff6de" stroke="#a57500" />
+  <text x="1380" y="227" text-anchor="middle" class="label">knowledge_base.db</text>
+
+  <rect x="1510" y="195" width="220" height="52" class="box" fill="#fff6de" stroke="#a57500" />
+  <text x="1620" y="227" text-anchor="middle" class="label">Chroma Vector DB</text>
+
+  <rect x="1270" y="265" width="460" height="52" class="box" fill="#fff6de" stroke="#a57500" />
+  <text x="1500" y="297" text-anchor="middle" class="label">RAG Query Engine</text>
+
+  <rect x="1270" y="335" width="460" height="80" class="box" fill="#fff6de" stroke="#a57500" />
+  <text x="1500" y="365" text-anchor="middle" class="small">Used by Orchestrator for evidence-grounded synthesis</text>
+  <text x="1500" y="388" text-anchor="middle" class="small">(CPCB historical context, citations, policy alignment)</text>
+
+  <!-- Agent Pipeline -->
+  <rect x="40" y="370" width="1720" height="550" class="group" />
+  <text x="56" y="395" class="section">8-Agent Intelligence Pipeline</text>
+
+  <!-- Row 1 -->
+  <rect x="90" y="420" width="250" height="64" class="box" fill="#dcf1ff" stroke="#1f6f9e" />
+  <text x="215" y="457" text-anchor="middle" class="label">AQI Monitor Agent</text>
+
+  <rect x="380" y="420" width="250" height="64" class="box" fill="#dcf1ff" stroke="#1f6f9e" />
+  <text x="505" y="457" text-anchor="middle" class="label">River Quality Agent</text>
+
+  <rect x="670" y="420" width="250" height="64" class="box" fill="#dff3ff" stroke="#1e6fa8" />
+  <text x="795" y="457" text-anchor="middle" class="label">Data Processing Agent</text>
+
+  <!-- Row 2 -->
+  <rect x="560" y="535" width="250" height="64" class="box" fill="#f0e6ff" stroke="#6d3fb5" />
+  <text x="685" y="572" text-anchor="middle" class="label">Vulnerability Agent</text>
+
+  <rect x="850" y="535" width="250" height="64" class="box" fill="#f0e6ff" stroke="#6d3fb5" />
+  <text x="975" y="572" text-anchor="middle" class="label">Policy Agent</text>
+
+  <rect x="1140" y="535" width="300" height="64" class="box" fill="#f0e6ff" stroke="#6d3fb5" />
+  <text x="1290" y="572" text-anchor="middle" class="label">Scenario Agent (+2.0C)</text>
+
+  <!-- Row 3 -->
+  <rect x="760" y="650" width="300" height="64" class="box" fill="#e4ffe8" stroke="#2f8f46" />
+  <text x="910" y="687" text-anchor="middle" class="label">Mitigation Agent (ROI)</text>
+
+  <rect x="760" y="765" width="400" height="86" class="box" fill="#ffe9c6" stroke="#a36a00" />
+  <text x="960" y="800" text-anchor="middle" class="label">Orchestrator Agent (XAI + Synthesis)</text>
+  <text x="960" y="825" text-anchor="middle" class="small">Cross-sector narrative and priority recommendations</text>
+
+  <!-- Utility Layer -->
+  <rect x="40" y="940" width="1150" height="180" class="group" />
+  <text x="56" y="965" class="section">Utility and Model Layer</text>
+
+  <rect x="80" y="985" width="500" height="64" class="box" fill="#e9f7ef" stroke="#2f8f46" />
+  <text x="330" y="1023" text-anchor="middle" class="label">helpers.py (AQI, WQI, Composite Risk formulas)</text>
+
+  <rect x="620" y="985" width="530" height="64" class="box" fill="#f0f4ff" stroke="#4b6cb7" />
+  <text x="885" y="1023" text-anchor="middle" class="label">ml_forecaster.py (Random Forest module, optional)</text>
+
+  <!-- Output Layer -->
+  <rect x="1230" y="940" width="530" height="180" class="group" />
+  <text x="1246" y="965" class="section">Output and Presentation</text>
+
+  <rect x="1260" y="985" width="220" height="64" class="box" fill="#fff0f0" stroke="#b04a4a" />
+  <text x="1370" y="1023" text-anchor="middle" class="label">latest_run.json</text>
+
+  <rect x="1500" y="985" width="230" height="64" class="box" fill="#fff0f0" stroke="#b04a4a" />
+  <text x="1615" y="1023" text-anchor="middle" class="label">Streamlit Dashboard</text>
+
+  <!-- Arrows: source to ingestion -->
+  <path d="M530 151 L90 451" class="arrow" />
+  <path d="M530 221 L380 451" class="arrow" />
+  <path d="M530 291 L215 451" class="arrow" />
+
+  <!-- Arrows: KB build -->
+  <path d="M530 221 L1270 151" class="arrow" />
+  <path d="M1380 177 L1380 195" class="arrow" />
+  <path d="M1620 177 L1620 195" class="arrow" />
+  <path d="M1620 247 L1500 265" class="arrow" />
+
+  <!-- Arrows: main pipeline -->
+  <path d="M340 452 L380 452" class="arrow" />
+  <path d="M630 452 L670 452" class="arrow" />
+  <path d="M795 484 L685 535" class="arrow" />
+  <path d="M795 484 L975 535" class="arrow" />
+  <path d="M795 484 L1290 535" class="arrow" />
+  <path d="M685 599 L860 650" class="arrow" />
+  <path d="M975 599 L910 650" class="arrow" />
+  <path d="M1290 599 L960 650" class="arrow" />
+  <path d="M910 714 L910 765" class="arrow" />
+
+  <!-- Arrows: knowledge to agents -->
+  <path d="M1270 221 L505 452" class="arrow" />
+  <path d="M1270 221 L685 567" class="arrow" />
+  <path d="M1270 291 L1160 808" class="arrow" />
+
+  <!-- Arrows: utility/model -->
+  <path d="M330 985 L215 484" class="arrow" />
+  <path d="M330 985 L505 484" class="arrow" />
+  <path d="M330 985 L910 714" class="arrow" />
+  <path d="M885 985 L1290 599" class="arrow-opt" />
+
+  <!-- Arrows: output -->
+  <path d="M1160 808 L1260 1017" class="arrow" />
+  <path d="M1480 1017 L1500 1017" class="arrow" />
+
+  <text x="90" y="1150" class="small">Project: Multi agent intelligent system for climate risks and sustainability development</text>
+</svg>
+
